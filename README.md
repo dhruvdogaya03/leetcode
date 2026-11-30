@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/dhruvdogaya03/leetcode/tree/master/0049-group-anagrams) |
+| [0205-isomorphic-strings](https://github.com/dhruvdogaya03/leetcode/tree/master/0205-isomorphic-strings) |
 ## String
 |  |
 | ------- |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/dhruvdogaya03/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/dhruvdogaya03/leetcode/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/dhruvdogaya03/leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0205-isomorphic-strings](https://github.com/dhruvdogaya03/leetcode/tree/master/0205-isomorphic-strings) |
 ## Sorting
 |  |
 | ------- |
