@@ -8,11 +8,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/dhruvdogaya03/leetcode/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/dhruvdogaya03/leetcode/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/dhruvdogaya03/leetcode/tree/master/0205-isomorphic-strings) |
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/dhruvdogaya03/leetcode/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dhruvdogaya03/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/dhruvdogaya03/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/dhruvdogaya03/leetcode/tree/master/0058-length-of-last-word) |
@@ -30,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/dhruvdogaya03/leetcode/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/dhruvdogaya03/leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/dhruvdogaya03/leetcode/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
