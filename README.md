@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/dhruvdogaya03/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/dhruvdogaya03/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dhruvdogaya03/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0338-counting-bits](https://github.com/dhruvdogaya03/leetcode/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/dhruvdogaya03/leetcode/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -105,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/dhruvdogaya03/leetcode/tree/master/0021-merge-two-sorted-lists) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/dhruvdogaya03/leetcode/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
