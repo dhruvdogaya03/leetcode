@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/dhruvdogaya03/leetcode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/dhruvdogaya03/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dhruvdogaya03/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/dhruvdogaya03/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/dhruvdogaya03/leetcode/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
@@ -112,5 +113,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/dhruvdogaya03/leetcode/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/dhruvdogaya03/leetcode/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
