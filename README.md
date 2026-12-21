@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/dhruvdogaya03/leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0136-single-number](https://github.com/dhruvdogaya03/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/dhruvdogaya03/leetcode/tree/master/0217-contains-duplicate) |
+| [0746-min-cost-climbing-stairs](https://github.com/dhruvdogaya03/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 ## Hash Table
 |  |
 | ------- |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/dhruvdogaya03/leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0338-counting-bits](https://github.com/dhruvdogaya03/leetcode/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/dhruvdogaya03/leetcode/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/dhruvdogaya03/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 ## Recursion
 |  |
 | ------- |
